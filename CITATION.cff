@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this macro, please cite the paper and this release."
+title: "Z-stack line-profile peak widths"
+abstract: "An ImageJ/Fiji macro that measures the widths of neighboring intensity peaks along lines drawn on an image stack. Written to measure the diameters of phalloidin-labeled inner hair cell stereocilia in lattice SIM stacks."
+version: 1.3.0
+date-released: 2026-12-23   # change to the date of the Zenodo release
+license: MIT
+type: software
+keywords:
+  - ImageJ
+  - Fiji
+  - stereocilia
+  - structured illumination microscopy
+  - image analysis
+  - hair cell
+authors:
+  - family-names: Krey
+    given-names: Jocelyn F.
+    affiliation: "Oregon Hearing Research Center and Vollum Institute, Oregon Health & Science University, Portland, OR, USA"
+    orcid: "https://orcid.org/0000-0002-3015-4081"
+  - family-names: Barr-Gillespie
+    given-names: Peter G.
+    affiliation: "Oregon Hearing Research Center and Vollum Institute, Oregon Health & Science University, Portland, OR, USA"
+    orcid: "https://orcid.org/0000-0002-9787-5860"
+# After the first Zenodo release, uncomment these two lines and fill them in:
+# repository-code: "https://github.com/<account>/zstack-line-profile-widths"
+# doi: "10.5281/zenodo.XXXXXXX"   # the concept DOI ("Cite all versions")
