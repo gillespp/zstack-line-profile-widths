@@ -4,7 +4,7 @@ An ImageJ/Fiji macro that measures the widths of neighboring intensity peaks alo
 
 Authors: Jocelyn F. Krey and Peter G. Barr-Gillespie. License: MIT (see `LICENSE`). Version 1.3.0.
 
-Archived version: [Zenodo DOI to be added after the first release]. Development version: [GitHub URL to be added].
+Archived version: https://doi.org/10.5281/zenodo.25584191. Development version: https://github.com/gillespp/zstack-line-profile-widths
 
 By default the user draws 12 lines per stack: rows 1–3 of each of four cells, labeled `C1R1` to `C4R3`.
 
@@ -81,7 +81,7 @@ If you use this macro, please cite the paper and the archived release.
 
 Krey JF, Chatterjee P, Lopez C, Barr-Gillespie PG. Development of cochlear inner hair cell stereocilia. I. Quantitation of hair-bundle dimensions. [Journal, year, and DOI to be added on publication.]
 
-Krey JF, Barr-Gillespie PG. Z-stack line-profile peak widths, version 1.3.0. Zenodo. [DOI to be added after the first release.]
+Krey JF, Barr-Gillespie PG. Z-stack line-profile peak widths, version 1.3.0. Zenodo. Zenodo. https://doi.org/10.5281/zenodo.25584191.
 
 See `CITATION.cff`.
 
